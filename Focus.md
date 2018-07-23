@@ -23,6 +23,39 @@ The [tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attribut
 
 The default tab order provided by the DOM position of native elements is convenient, but there are times when you'll want to modify the tab order. For these cases you can use the `tabindex` HTML attribute to explicitly [set an element's tab position](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex).
 
+### Skip Links
+
+You can provide a link at the top of the page which jumps the user down to an anchor or target at the beginning of the main content so they don't need to tap through all the links to get to the content if they so choose. 
+
+```
+<a href="#maincontent" class="skip-link">Slip to main content</a>
+<nav>
+...
+</nav>
+
+<main id="maincontent" tabindex="-1">
+</main>
+```
+
+Then add the styling and make sure the `skip-link` has an absolute position and it is off-screen.
+
+```
+skip-link {
+   position: absolute;
+   top: -40px;
+   left: 0;
+   background-color: #000;
+   color: #fff;
+   padding: 10px;
+   z-index: 100;
+}
+
+skip-link:focus {
+    top: 0;
+```
+
+The `:focus` pseudo-class matches every time the corresponding element gains focus.
+
 ***
 
 Links
@@ -30,3 +63,5 @@ Links
 
 * [Focus Management](https://www.w3.org/TR/html5/editing.html#focus-management)
 * [Using tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
+* [Skip Links](https://webaim.org/techniques/skipnav/)
+* [Removing Headaches from Focus Management] (https://developers.google.com/web/updates/2016/03/focus-start-point?hl=en)
