@@ -56,12 +56,33 @@ skip-link:focus {
 
 The `:focus` pseudo-class matches every time the corresponding element gains focus.
 
+
+### Roving Focus
+
+TODO
+[Implementing Keyboard Effects](https://classroom.udacity.com/nanodegrees/nd001/parts/4942f4d7-a48d-4794-9eb0-404b3ed3cfe1/modules/d91b4314-da9f-45ea-902e-0b1fb5a06c34/lessons/7962031279/concepts/79652644810923)
+
+### Offscreen Content
+
+To find your missing focus you can type `document.activeElement` into your dev tools **console**.
+
+You can also audit accessibility in dev tools **audits**. 
+
+For off-screen elements, you could use `visibility: hidden;` or `display: none;` to prevent focus on them. When the element comes on screen we can change `visibility: visible;` or `display: block;`.
+
+
+### Modals and Keyboard Traps
+
+You don't wnat the focus to be trapped in any element, but for some elements like modal window we can have a temporary trap so teh focus doesn't move outside of the modal window.
+
+The HTML [dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog) element represents a dialog box or other interactive component, such as an inspector or window.
+
 ***
 
 Links
-
 
 * [Focus Management](https://www.w3.org/TR/html5/editing.html#focus-management)
 * [Using tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
 * [Skip Links](https://webaim.org/techniques/skipnav/)
 * [Removing Headaches from Focus Management] (https://developers.google.com/web/updates/2016/03/focus-start-point?hl=en)
+* [Document Active Element](https://developer.mozilla.org/en-US/docs/Web/API/DocumentOrShadowRoot/activeElement)
