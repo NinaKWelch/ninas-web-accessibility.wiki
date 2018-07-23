@@ -1,9 +1,6 @@
 * All page functionality should be available using the keyboard
-
 * Page-specified shortcut keys and accesskeys do not conflict with existing browser and screen reader shortcuts
-
 * Keyboard focus is never locked or trapped at one particular page element
-
 * The reading and navigation order (determined by code order) is logical and intuitive.
 
 You can move focus around the page using your keyboard:
