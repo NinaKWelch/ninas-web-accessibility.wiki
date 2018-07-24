@@ -52,6 +52,26 @@ for (var i = 0, headings = $$('h1,h2,h3,h4,h5,h6');
 }
 ```
 
+If you think a heading will help to improve accessibility, but doesn't need to be seen, you can move it off screen. 
+
+1. Add the heading to HTML
+```
+<article class="restaurant-selection">
+    <h2 class="restaurant-selection-title">Restaurants</h2>
+    <ul id="restaurants-list" class="flex-container"></ul>
+</article>
+```
+
+2. Style it off screen 
+
+```
+.restaurant-selection-title {
+    position: absolute;
+    top: 0;
+    left: -50px;
+}
+```
+
 
 ***
 
