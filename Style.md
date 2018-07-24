@@ -65,3 +65,5 @@ toggle[aria-pressed="true"] {
 Links
 
 * [Material Design Accessibility recommendations for touch targets](https://material.io/design/usability/accessibility.html#)
+* [Lighthouse Audit Tool](https://developers.google.com/web/tools/lighthouse/)
+* [No Coffee](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl?hl=en-US)
