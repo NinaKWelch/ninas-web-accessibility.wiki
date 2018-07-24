@@ -1,0 +1,31 @@
+### Styling focus
+
+Browsers have native styling for focused elements (focus ring), but you can change it with the [focus](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus) pseudo-element. 
+
+* Remove the [outline](https://developer.mozilla.org/en-US/docs/Web/CSS/outline)
+* Use [before](https://developer.mozilla.org/en-US/docs/Web/CSS/::before) to style ie. the radio button
+* Combine styles with the [hover](https://developer.mozilla.org/en-US/docs/Web/CSS/outline) state
+
+```
+button:hover,
+button:focus {
+background-color: #000;
+color: #fff;
+}
+
+button:focus {
+outline: 0;
+box-shadow: 0 0 8px 3px rgba(255, 255, 255, 0.8);
+}
+
+// removes the focus ring form the radio button text
+radio:focus {
+outline: 0;
+}
+// adds a focus ring to the radio button
+radio:focus::before {
+box-shadow: 0 0 8px 3px rgba(255, 255, 255, 0.8);
+}
+```
+
+This will be very useful specially if the background colour hides the native focus ring or with radio buttons, where both the text and the button are highlighted, if no adjustments are made.
